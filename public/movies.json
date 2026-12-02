@@ -1,0 +1,45 @@
+
+[
+  {
+    "id": 1,
+    "title": "Lokah Chapter 1: Chandra ",
+    "genre": "Action",
+    "year": 2025,
+    "rating": 7.6
+  },
+  {
+    "id": 2,
+    "title": "Vaazha II: Biopic of a Billion Bros",
+    "genre": "Comedy",
+    "year": 2026,
+    "rating": 7.9
+  },
+  {
+    "id": 3,
+    "title": "The Shawshank Redemption",
+    "genre": "Drama",
+    "year": 1994,
+    "rating": 9.3
+  },
+  {
+    "id": 4,
+    "title": "John Wick",
+    "genre": "Action",
+    "year": 2014,
+    "rating": 7.4
+  },
+  {
+    "id": 5,
+    "title": "Masthishka Maranam",
+    "genre": "Sci-Fi",
+    "year": 2026,
+    "rating": 6.3
+  },
+  {
+    "id": 6,
+    "title": "The Notebook",
+    "genre": "Romance",
+    "year": 2004,
+    "rating": 7.8
+  }
+]

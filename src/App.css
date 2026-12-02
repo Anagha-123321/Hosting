@@ -1,0 +1,273 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #f5f3ff, #eef5ff, #fff1f7);
+  color: #34324a;
+  min-height: 100vh;
+}
+
+.app {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 35px 0;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 45px 20px;
+  margin-bottom: 35px;
+  border-radius: 24px;
+  background: linear-gradient(120deg, #a78bfa, #93c5fd, #f9a8d4);
+  color: white;
+  box-shadow: 0 10px 30px rgba(139, 130, 220, 0.18);
+}
+
+header h1 {
+  font-size: 38px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 15px;
+  opacity: 0.95;
+}
+
+/* Section headings */
+h2 {
+  font-size: 23px;
+  color: #514b75;
+  margin-bottom: 18px;
+}
+
+/* Genre filters */
+.filter-section {
+  margin-bottom: 35px;
+}
+
+.filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.filter-buttons button {
+  padding: 10px 20px;
+  border: 1px solid #e3ddfa;
+  border-radius: 25px;
+  background: #ffffff;
+  color: #756c9c;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.filter-buttons button:hover {
+  background: #eee9ff;
+  transform: translateY(-2px);
+}
+
+.filter-buttons .active-filter {
+  background: linear-gradient(120deg, #a78bfa, #8b9cf6);
+  color: white;
+  border-color: transparent;
+  box-shadow: 0 5px 15px rgba(139, 130, 220, 0.2);
+}
+
+/* Movie cards */
+.movies-section {
+  margin-bottom: 40px;
+}
+
+.movie-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+}
+
+.movie-card {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 25px;
+  border-radius: 18px;
+  border: 1px solid #ebe7fa;
+  box-shadow: 0 5px 20px rgba(100, 90, 150, 0.07);
+  transition: all 0.3s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(100, 90, 150, 0.13);
+}
+
+.movie-card h3 {
+  font-size: 19px;
+  color: #62558f;
+  margin-bottom: 15px;
+}
+
+.movie-card p {
+  color: #77738d;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.movie-card strong {
+  color: #514b75;
+}
+
+/* Buttons */
+button {
+  font-family: inherit;
+}
+
+.add-btn {
+  width: 100%;
+  margin-top: 12px;
+  padding: 11px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(120deg, #a78bfa, #8b9cf6);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-btn:hover {
+  background: linear-gradient(120deg, #9273ed, #7488ec);
+  transform: translateY(-2px);
+}
+
+.added-btn {
+  width: 100%;
+  margin-top: 12px;
+  padding: 11px;
+  border: none;
+  border-radius: 10px;
+  background: #d9f3e5;
+  color: #438b68;
+  font-weight: 600;
+  cursor: not-allowed;
+}
+
+/* Watchlist */
+.watchlist {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 28px;
+  border-radius: 20px;
+  border: 1px solid #ebe7fa;
+  box-shadow: 0 5px 20px rgba(100, 90, 150, 0.07);
+}
+
+.watchlist h2 {
+  margin-bottom: 20px;
+}
+
+.watchlist p {
+  color: #858098;
+  font-size: 14px;
+}
+
+.watchlist-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 16px 0;
+  border-bottom: 1px solid #eeeaf7;
+}
+
+.watchlist-item:last-child {
+  border-bottom: none;
+}
+
+.watchlist-item h3 {
+  color: #62558f;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.watchlist-item p {
+  color: #858098;
+}
+
+.remove-btn {
+  padding: 9px 16px;
+  border: none;
+  border-radius: 9px;
+  background: #ffe5ec;
+  color: #cf6684;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.remove-btn:hover {
+  background: #ffd2df;
+  transform: translateY(-2px);
+}
+
+/* Loading spinner */
+.spinner {
+  width: 42px;
+  height: 42px;
+  margin: 30px auto;
+  border: 4px solid #e9e3fa;
+  border-top: 4px solid #a78bfa;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.no-movies {
+  color: #858098;
+  padding: 20px 0;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .app {
+    width: 94%;
+  }
+
+  header h1 {
+    font-size: 29px;
+  }
+
+  .movie-container {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  header {
+    padding: 35px 15px;
+  }
+
+  header h1 {
+    font-size: 25px;
+  }
+
+  .watchlist {
+    padding: 18px;
+  }
+
+  .watchlist-item {
+    align-items: flex-start;
+  }
+}
